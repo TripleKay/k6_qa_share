@@ -1,0 +1,18 @@
+{
+  "facility_id": "{{FACILITY_ID}}",
+  "package_id": "{{PACKAGE_ID}}",
+  "booking_date": "{{ALTERNATE_BOOKING_DATE}}",
+  "source": "WALK-IN",
+  "sale_price_type": "PUBLIC",
+  "status": "CONFIRMED",
+  "patient_name": "QA Update Patient",
+  "phone_number": "09100000002",
+  "identity_number": "12/QA(N)000002",
+  "date_of_birth": "1990-02-02",
+  "gender": "Male",
+  "hrn": "",
+  "hri": "",
+  "father_name": "Update Father",
+  "address": "Yangon",
+  "remark": "QA race update test"
+}

@@ -1,0 +1,21 @@
+{
+  "facility_id": "{{FACILITY_ID}}",
+  "booking_date": "{{BOOKING_DATE}}",
+  "source": "WALK-IN",
+  "sale_price_type": "PUBLIC",
+  "status": "CONFIRMED",
+  "patientInfos": [
+    {
+      "patient_name": "{{PATIENT_NAME}}",
+      "phone_number": "{{PATIENT_PHONE}}",
+      "package_id": "{{PACKAGE_ID}}",
+      "identity_number": "{{IDENTITY_NUMBER}}",
+      "date_of_birth": "1990-01-01",
+      "gender": "Male",
+      "hrn": "",
+      "hri": "",
+      "father_name": "QA Father",
+      "address": "Yangon"
+    }
+  ]
+}

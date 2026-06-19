@@ -1,0 +1,6 @@
+{
+  "facility_id": "{{FACILITY_ID}}",
+  "total_count": "{{CAPACITY_LIMIT}}",
+  "configuration_type": "Override",
+  "date": "{{BOOKING_DATE}}"
+}
